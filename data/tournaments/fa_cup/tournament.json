@@ -1,0 +1,40 @@
+{
+  "id": "fa_cup",
+  "name": "Кубок Англии (FA Cup)",
+  "name_en": "FA Cup",
+  "type": "cup",
+  "country": "Англия",
+  "country_id": "england",
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "tier": 0,
+  "founded": 1871,
+  "organizer": "The FA",
+  "logo": "fa_cup.png",
+  "reputation": 95,
+  "description": "Старейший футбольный турнир в мире. Открыт для всех уровней английского футбола.",
+  "format": {
+    "knockout_only": true,
+    "rounds": [
+      "Extra Preliminary", "Preliminary", "First Qualifying", "Second Qualifying",
+      "Third Qualifying", "Fourth Qualifying", "First Round Proper", "Second Round",
+      "Third Round", "Fourth Round", "Fifth Round", "Quarter-finals",
+      "Semi-finals", "Final"
+    ],
+    "premier_league_entry": "Third Round",
+    "single_match": true,
+    "replays": true,
+    "extra_time": true,
+    "penalties": true
+  },
+  "prize_money": {
+    "winner": 2000000,
+    "runner_up": 1000000,
+    "semi_final_loser": 500000,
+    "quarter_final_loser": 250000
+  },
+  "current_champion": "Manchester City",
+  "most_titles": {
+    "team": "Arsenal",
+    "count": 14
+  }
+}

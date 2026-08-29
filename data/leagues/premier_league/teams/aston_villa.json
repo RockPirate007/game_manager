@@ -2,47 +2,46 @@
   "id": "aston_villa",
   "name": "Астон Вилла",
   "name_en": "Aston Villa",
-  "short_name": "AVFC",
+  "short_name": "AST",
   "city": "Бирмингем",
   "stadium": "Вилла Парк",
-  "stadium_capacity": 42640,
+  "stadium_capacity": 42785,
   "founded": 1874,
-  "colors": {"primary": "#670E36", "secondary": "#95BFE5"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "aston_villa.png",
   "league": "premier_league",
   "budget": 120000000,
   "reputation": 82,
-  "style": "attacking",
+  "style": "balanced",
   "tendency": "balanced",
-  "owner": "NSWE (Nassef Sawiris & Wes Edens)",
-  "chairman": "Nassef Sawiris",
+  "owner": "Owner",
+  "chairman": "Chairman",
   "manager": "Unai Emery",
   "board_expectations": {
-    "league": "top_six",
-    "cup": "quarter_final",
-    "champions_league": "quarter_final",
-    "patience": 85
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
-    "league_titles": 7,
-    "fa_cups": 7,
-    "league_cups": 5,
-    "champions_leagues": 1,
-    "europa_leagues": 1,
-    "community_shields": 1
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
   },
-  "rivalry": ["birmingham_city"],
+  "rivalry": [],
   "facilities": {
-    "training_ground": 8,
-    "youth_academy": 8,
-    "stadium": 8,
-    "medical": 8
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
   },
   "tactics": {
     "preferred_formation": "4-2-3-1",
     "attacking_style": "balanced",
     "defensive_line": "medium",
-    "pressing": "high",
-    "tempo": "high"
+    "pressing": "medium",
+    "tempo": "medium"
   }
 }

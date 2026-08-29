@@ -1,48 +1,47 @@
 {
   "id": "newcastle",
   "name": "Ньюкасл",
-  "name_en": "Newcastle United",
-  "short_name": "NUFC",
+  "name_en": "Newcastle",
+  "short_name": "NEW",
   "city": "Ньюкасл",
   "stadium": "Сент-Джеймс Парк",
   "stadium_capacity": 52305,
   "founded": 1892,
-  "colors": {"primary": "#241F20", "secondary": "#FFFFFF"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "newcastle.png",
   "league": "premier_league",
   "budget": 150000000,
   "reputation": 85,
   "style": "balanced",
-  "tendency": "direct",
-  "owner": "PIF (Public Investment Fund)",
-  "chairman": "Yasir Al-Rumayyan",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
   "manager": "Eddie Howe",
   "board_expectations": {
-    "league": "top_six",
-    "cup": "semi_final",
-    "champions_league": "quarter_final",
-    "patience": 85
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
-    "league_titles": 4,
-    "fa_cups": 6,
-    "league_cups": 0,
-    "champions_leagues": 0,
-    "europa_leagues": 0,
-    "community_shields": 1
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
   },
-  "rivalry": ["sunderland"],
+  "rivalry": [],
   "facilities": {
-    "training_ground": 8,
+    "training_ground": 7,
     "youth_academy": 7,
-    "stadium": 9,
-    "medical": 8
+    "stadium": 7,
+    "medical": 7
   },
   "tactics": {
     "preferred_formation": "4-3-3",
     "attacking_style": "balanced",
     "defensive_line": "medium",
-    "pressing": "high",
-    "tempo": "high"
+    "pressing": "medium",
+    "tempo": "medium"
   }
 }

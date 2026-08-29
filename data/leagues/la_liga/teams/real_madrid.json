@@ -2,44 +2,43 @@
   "id": "real_madrid",
   "name": "Реал Мадрид",
   "name_en": "Real Madrid",
-  "short_name": "RMA",
+  "short_name": "REA",
   "city": "Мадрид",
   "stadium": "Сантьяго Бернабеу",
-  "stadium_capacity": 83186,
+  "stadium_capacity": 81044,
   "founded": 1902,
-  "colors": {"primary": "#FFFFFF", "secondary": "#00529F"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "real_madrid.png",
   "league": "la_liga",
   "budget": 300000000,
-  "reputation": 99,
-  "style": "attacking",
+  "reputation": 98,
+  "style": "balanced",
   "tendency": "balanced",
-  "owner": "Socio (Club-owned)",
-  "chairman": "Florentino Pérez",
+  "owner": "Owner",
+  "chairman": "Chairman",
   "manager": "Carlo Ancelotti",
   "board_expectations": {
-    "league": "champion",
-    "cup": "win",
-    "champions_league": "win",
-    "patience": 90
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
-    "league_titles": 36,
-    "copa_del_rey": 20,
-    "champions_leagues": 15,
-    "europa_leagues": 0,
-    "super_cups": 13,
-    "uefa_super_cups": 6
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
   },
-  "rivalry": ["barcelona"],
+  "rivalry": [],
   "facilities": {
-    "training_ground": 10,
-    "youth_academy": 10,
-    "stadium": 10,
-    "medical": 10
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
   },
   "tactics": {
-    "preferred_formation": "4-3-3",
+    "preferred_formation": "4-3-1-2",
     "attacking_style": "balanced",
     "defensive_line": "medium",
     "pressing": "medium",

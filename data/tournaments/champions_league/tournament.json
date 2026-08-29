@@ -1,0 +1,62 @@
+{
+  "id": "champions_league",
+  "name": "Лига Чемпионов УЕФА",
+  "name_en": "UEFA Champions League",
+  "type": "champions_league",
+  "country": "Европа",
+  "country_id": "europe",
+  "flag": "🇪🇺",
+  "tier": 0,
+  "founded": 1955,
+  "organizer": "UEFA",
+  "logo": "champions_league.png",
+  "reputation": 100,
+  "description": "Престижнейший клубный турнир Европы. Лучшие команды континента борются за главный трофей.",
+  "format": {
+    "group_stage": {
+      "groups": 8,
+      "teams_per_group": 4,
+      "matches_per_team": 6,
+      "qualify_per_group": 2
+    },
+    "knockout_stage": {
+      "round_of_16": true,
+      "quarter_finals": true,
+      "semi_finals": true,
+      "final": true,
+      "two_legged": true,
+      "final_single_match": true
+    }
+  },
+  "qualification": {
+    "direct_spots": {
+      "england": 4,
+      "spain": 4,
+      "germany": 4,
+      "italy": 4,
+      "france": 3
+    },
+    "qualifying_rounds": true
+  },
+  "prize_money": {
+    "participation": 15640000,
+    "win_group_match": 2800000,
+    "draw_group_match": 930000,
+    "round_of_16": 9600000,
+    "quarter_final": 10600000,
+    "semi_final": 12500000,
+    "final": 15500000,
+    "winner": 20000000
+  },
+  "season_schedule": {
+    "group_stage_start": "September",
+    "group_stage_end": "December",
+    "knockout_start": "February",
+    "final_date": "June"
+  },
+  "current_champion": "Manchester City",
+  "most_titles": {
+    "team": "Real Madrid",
+    "count": 14
+  }
+}

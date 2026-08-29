@@ -1,47 +1,46 @@
 {
   "id": "atletico_madrid",
   "name": "Атлетико Мадрид",
-  "name_en": "Atlético Madrid",
-  "short_name": "ATM",
+  "name_en": "Atletico Madrid",
+  "short_name": "ATL",
   "city": "Мадрид",
-  "stadium": "Сивитас Метрополитано",
-  "stadium_capacity": 70460,
+  "stadium": "Метрополитано",
+  "stadium_capacity": 68456,
   "founded": 1903,
-  "colors": {"primary": "#CB3524", "secondary": "#272E61"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "atletico_madrid.png",
   "league": "la_liga",
-  "budget": 150000000,
-  "reputation": 88,
-  "style": "defensive",
-  "tendency": "counter",
-  "owner": "Socio (Club-owned)",
-  "chairman": "Enrique Cerezo",
+  "budget": 200000000,
+  "reputation": 92,
+  "style": "balanced",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
   "manager": "Diego Simeone",
   "board_expectations": {
-    "league": "top_three",
-    "cup": "semi_final",
-    "champions_league": "quarter_final",
-    "patience": 95
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
-    "league_titles": 11,
-    "copa_del_rey": 10,
-    "champions_leagues": 0,
-    "europa_leagues": 3,
-    "super_cups": 3,
-    "uefa_super_cups": 3
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
   },
-  "rivalry": ["real_madrid"],
+  "rivalry": [],
   "facilities": {
-    "training_ground": 9,
-    "youth_academy": 8,
-    "stadium": 9,
-    "medical": 9
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
   },
   "tactics": {
     "preferred_formation": "3-5-2",
-    "attacking_style": "counter",
-    "defensive_line": "low",
+    "attacking_style": "balanced",
+    "defensive_line": "medium",
     "pressing": "medium",
     "tempo": "medium"
   }

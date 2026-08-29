@@ -1,0 +1,47 @@
+{
+  "id": "brentford",
+  "name": "Брентфорд",
+  "name_en": "Brentford",
+  "short_name": "BRE",
+  "city": "Лондон",
+  "stadium": "Gtech Community Stadium",
+  "stadium_capacity": 17250,
+  "founded": 1889,
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
+  "logo": "brentford.png",
+  "league": "premier_league",
+  "budget": 80000000,
+  "reputation": 72,
+  "style": "balanced",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
+  "manager": "Thomas Frank",
+  "board_expectations": {
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
+  },
+  "history": {
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
+  },
+  "rivalry": [],
+  "facilities": {
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
+  },
+  "tactics": {
+    "preferred_formation": "3-5-2",
+    "attacking_style": "balanced",
+    "defensive_line": "medium",
+    "pressing": "medium",
+    "tempo": "medium"
+  }
+}

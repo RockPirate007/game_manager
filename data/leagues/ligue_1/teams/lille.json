@@ -1,0 +1,47 @@
+{
+  "id": "lille",
+  "name": "Лилль",
+  "name_en": "Lille",
+  "short_name": "LIL",
+  "city": "Лилль",
+  "stadium": "Пьер Моруа",
+  "stadium_capacity": 50186,
+  "founded": 1944,
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
+  "logo": "lille.png",
+  "league": "ligue_1",
+  "budget": 100000000,
+  "reputation": 82,
+  "style": "balanced",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
+  "manager": "Paulo Fonseca",
+  "board_expectations": {
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
+  },
+  "history": {
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
+  },
+  "rivalry": [],
+  "facilities": {
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
+  },
+  "tactics": {
+    "preferred_formation": "4-4-2",
+    "attacking_style": "balanced",
+    "defensive_line": "medium",
+    "pressing": "medium",
+    "tempo": "medium"
+  }
+}

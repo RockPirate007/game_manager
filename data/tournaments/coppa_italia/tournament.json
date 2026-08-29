@@ -1,0 +1,32 @@
+{
+  "id": "coppa_italia",
+  "name": "Кубок Италии (Коппа Италия)",
+  "name_en": "Coppa Italia",
+  "type": "cup",
+  "country": "Италия",
+  "country_id": "italy",
+  "flag": "🇮🇹",
+  "tier": 0,
+  "founded": 1922,
+  "organizer": "FIGC",
+  "logo": "coppa_italia.png",
+  "reputation": 88,
+  "description": "Главный кубковый турнир Италии.",
+  "format": {
+    "knockout_only": true,
+    "rounds": [
+      "Preliminary Round", "First Round", "Second Round", "Round of 16",
+      "Quarter-finals", "Semi-finals", "Final"
+    ],
+    "serie_a_entry": "Second Round",
+    "two_legged_semi": true,
+    "final_single_match": true,
+    "extra_time": true,
+    "penalties": true
+  },
+  "current_champion": "Juventus",
+  "most_titles": {
+    "team": "Juventus",
+    "count": 14
+  }
+}

@@ -2,47 +2,46 @@
   "id": "chelsea",
   "name": "Челси",
   "name_en": "Chelsea",
-  "short_name": "CFC",
+  "short_name": "CHE",
   "city": "Лондон",
   "stadium": "Стэмфорд Бридж",
-  "stadium_capacity": 40343,
+  "stadium_capacity": 40834,
   "founded": 1905,
-  "colors": {"primary": "#034694", "secondary": "#FFFFFF"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "chelsea.png",
   "league": "premier_league",
-  "budget": 220000000,
+  "budget": 250000000,
   "reputation": 90,
   "style": "balanced",
-  "tendency": "flexible",
-  "owner": "Todd Boehly / Clearlake Capital",
-  "chairman": "Todd Boehly",
-  "manager": "Enzo Maresca",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
+  "manager": "Mauricio Pochettino",
   "board_expectations": {
-    "league": "top_four",
-    "cup": "semi_final",
-    "champions_league": "quarter_final",
-    "patience": 75
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
-    "league_titles": 6,
-    "fa_cups": 8,
-    "league_cups": 5,
-    "champions_leagues": 2,
-    "europa_leagues": 2,
-    "community_shields": 4
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
   },
-  "rivalry": ["arsenal", "tottenham"],
+  "rivalry": [],
   "facilities": {
-    "training_ground": 9,
-    "youth_academy": 9,
+    "training_ground": 7,
+    "youth_academy": 7,
     "stadium": 7,
-    "medical": 9
+    "medical": 7
   },
   "tactics": {
     "preferred_formation": "4-2-3-1",
     "attacking_style": "balanced",
     "defensive_line": "medium",
-    "pressing": "high",
+    "pressing": "medium",
     "tempo": "medium"
   }
 }
