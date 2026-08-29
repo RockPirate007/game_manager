@@ -1,0 +1,32 @@
+{
+  "id": "copa_del_rey",
+  "name": "Кубок Испании (Копа дель Рей)",
+  "name_en": "Copa del Rey",
+  "type": "cup",
+  "country": "Испания",
+  "country_id": "spain",
+  "flag": "🇪🇸",
+  "tier": 0,
+  "founded": 1903,
+  "organizer": "RFEF",
+  "logo": "copa_del_rey.png",
+  "reputation": 92,
+  "description": "Главный кубковый турнир Испании.",
+  "format": {
+    "knockout_only": true,
+    "rounds": [
+      "First Round", "Second Round", "Third Round", "Round of 32",
+      "Round of 16", "Quarter-finals", "Semi-finals", "Final"
+    ],
+    "la_liga_entry": "Round of 64",
+    "two_legged_until_final": true,
+    "final_single_match": true,
+    "extra_time": true,
+    "penalties": true
+  },
+  "current_champion": "Real Madrid",
+  "most_titles": {
+    "team": "Barcelona",
+    "count": 31
+  }
+}

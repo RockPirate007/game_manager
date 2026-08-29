@@ -1,0 +1,47 @@
+{
+  "id": "luton",
+  "name": "Лутон Таун",
+  "name_en": "Luton Town",
+  "short_name": "LUT",
+  "city": "Лутон",
+  "stadium": "Кенилворт Роуд",
+  "stadium_capacity": 10356,
+  "founded": 1885,
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
+  "logo": "luton.png",
+  "league": "premier_league",
+  "budget": 30000000,
+  "reputation": 60,
+  "style": "balanced",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
+  "manager": "Rob Edwards",
+  "board_expectations": {
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
+  },
+  "history": {
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
+  },
+  "rivalry": [],
+  "facilities": {
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
+  },
+  "tactics": {
+    "preferred_formation": "3-5-2",
+    "attacking_style": "balanced",
+    "defensive_line": "medium",
+    "pressing": "medium",
+    "tempo": "medium"
+  }
+}

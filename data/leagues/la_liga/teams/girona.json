@@ -1,35 +1,34 @@
 {
   "id": "girona",
   "name": "Жирона",
-  "name_en": "Girona FC",
+  "name_en": "Girona",
   "short_name": "GIR",
   "city": "Жирона",
   "stadium": "Монтиливи",
-  "stadium_capacity": 14500,
+  "stadium_capacity": 13500,
   "founded": 1930,
-  "colors": {"primary": "#CD2534", "secondary": "#003DA5"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "girona.png",
   "league": "la_liga",
-  "budget": 40000000,
-  "reputation": 75,
-  "style": "attacking",
-  "tendency": "possession",
-  "owner": "City Football Group",
-  "chairman": "Delfí Geli",
+  "budget": 50000000,
+  "reputation": 72,
+  "style": "balanced",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
   "manager": "Michel",
   "board_expectations": {
-    "league": "top_ten",
-    "cup": "quarter_final",
-    "champions_league": "group_stage",
-    "patience": 80
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
     "league_titles": 0,
-    "copa_del_rey": 0,
-    "champions_leagues": 0,
-    "europa_leagues": 0,
-    "super_cups": 0,
-    "uefa_super_cups": 0
+    "fa_cups": 0,
+    "league_cups": 0
   },
   "rivalry": [],
   "facilities": {
@@ -40,9 +39,9 @@
   },
   "tactics": {
     "preferred_formation": "4-3-3",
-    "attacking_style": "possession",
-    "defensive_line": "high",
-    "pressing": "high",
-    "tempo": "high"
+    "attacking_style": "balanced",
+    "defensive_line": "medium",
+    "pressing": "medium",
+    "tempo": "medium"
   }
 }

@@ -1,0 +1,31 @@
+{
+  "id": "dfb_pokal",
+  "name": "Кубок Германии (DFB-Pokal)",
+  "name_en": "DFB-Pokal",
+  "type": "cup",
+  "country": "Германия",
+  "country_id": "germany",
+  "flag": "🇩🇪",
+  "tier": 0,
+  "founded": 1935,
+  "organizer": "DFB",
+  "logo": "dfb_pokal.png",
+  "reputation": 90,
+  "description": "Главный кубковый турнир Германии.",
+  "format": {
+    "knockout_only": true,
+    "rounds": [
+      "First Round", "Second Round", "Round of 16",
+      "Quarter-finals", "Semi-finals", "Final"
+    ],
+    "bundesliga_entry": "First Round",
+    "single_match": true,
+    "extra_time": true,
+    "penalties": true
+  },
+  "current_champion": "RB Leipzig",
+  "most_titles": {
+    "team": "Bayern Munich",
+    "count": 20
+  }
+}

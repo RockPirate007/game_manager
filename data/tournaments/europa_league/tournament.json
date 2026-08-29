@@ -1,0 +1,48 @@
+{
+  "id": "europa_league",
+  "name": "Лига Европы УЕФА",
+  "name_en": "UEFA Europa League",
+  "type": "europa_league",
+  "country": "Европа",
+  "country_id": "europe",
+  "flag": "🇪🇺",
+  "tier": 0,
+  "founded": 1971,
+  "organizer": "UEFA",
+  "logo": "europa_league.png",
+  "reputation": 90,
+  "description": "Второй по значимости клубный турнир Европы.",
+  "format": {
+    "group_stage": {
+      "groups": 8,
+      "teams_per_group": 4,
+      "matches_per_team": 6,
+      "qualify_per_group": 2
+    },
+    "knockout_stage": {
+      "round_of_32": true,
+      "round_of_16": true,
+      "quarter_finals": true,
+      "semi_finals": true,
+      "final": true,
+      "two_legged": true,
+      "final_single_match": true
+    }
+  },
+  "prize_money": {
+    "participation": 3630000,
+    "win_group_match": 630000,
+    "draw_group_match": 210000,
+    "round_of_32": 500000,
+    "round_of_16": 1200000,
+    "quarter_final": 1800000,
+    "semi_final": 2800000,
+    "final": 4600000,
+    "winner": 8600000
+  },
+  "current_champion": "Sevilla",
+  "most_titles": {
+    "team": "Sevilla",
+    "count": 7
+  }
+}

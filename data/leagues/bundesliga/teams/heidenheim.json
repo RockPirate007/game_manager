@@ -1,0 +1,47 @@
+{
+  "id": "heidenheim",
+  "name": "Хайденхайм",
+  "name_en": "Heidenheim",
+  "short_name": "HEI",
+  "city": "Хайденхайм",
+  "stadium": "Фойт-Арена",
+  "stadium_capacity": 15000,
+  "founded": 1846,
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
+  "logo": "heidenheim.png",
+  "league": "bundesliga",
+  "budget": 25000000,
+  "reputation": 58,
+  "style": "balanced",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
+  "manager": "Frank Schmidt",
+  "board_expectations": {
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
+  },
+  "history": {
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
+  },
+  "rivalry": [],
+  "facilities": {
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
+  },
+  "tactics": {
+    "preferred_formation": "4-4-2",
+    "attacking_style": "balanced",
+    "defensive_line": "medium",
+    "pressing": "medium",
+    "tempo": "medium"
+  }
+}

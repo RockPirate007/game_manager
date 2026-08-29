@@ -2,45 +2,44 @@
   "id": "manchester_united",
   "name": "Манчестер Юнайтед",
   "name_en": "Manchester United",
-  "short_name": "MUFC",
+  "short_name": "MAN",
   "city": "Манчестер",
   "stadium": "Олд Траффорд",
-  "stadium_capacity": 74310,
+  "stadium_capacity": 74140,
   "founded": 1878,
-  "colors": {"primary": "#DA291C", "secondary": "#FBE122"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "manchester_united.png",
   "league": "premier_league",
-  "budget": 180000000,
-  "reputation": 91,
+  "budget": 250000000,
+  "reputation": 92,
   "style": "balanced",
-  "tendency": "direct",
-  "owner": "INEOS",
-  "chairman": "Jim Ratcliffe",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
   "manager": "Erik ten Hag",
   "board_expectations": {
-    "league": "top_four",
-    "cup": "final",
-    "champions_league": "quarter_final",
-    "patience": 80
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
-    "league_titles": 20,
-    "fa_cups": 13,
-    "league_cups": 6,
-    "champions_leagues": 3,
-    "europa_leagues": 1,
-    "community_shields": 21
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
   },
-  "rivalry": ["manchester_city", "liverpool"],
+  "rivalry": [],
   "facilities": {
-    "training_ground": 8,
-    "youth_academy": 9,
-    "stadium": 8,
-    "medical": 8
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
   },
   "tactics": {
     "preferred_formation": "4-2-3-1",
-    "attacking_style": "counter",
+    "attacking_style": "balanced",
     "defensive_line": "medium",
     "pressing": "medium",
     "tempo": "medium"

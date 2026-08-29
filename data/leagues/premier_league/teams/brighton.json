@@ -1,48 +1,47 @@
 {
   "id": "brighton",
   "name": "Брайтон",
-  "name_en": "Brighton & Hove Albion",
-  "short_name": "BHAFC",
+  "name_en": "Brighton",
+  "short_name": "BRI",
   "city": "Брайтон",
-  "stadium": "Амэкс",
-  "stadium_capacity": 31876,
+  "stadium": "Амекс",
+  "stadium_capacity": 31800,
   "founded": 1901,
-  "colors": {"primary": "#0057B8", "secondary": "#FFFFFF"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "brighton.png",
   "league": "premier_league",
-  "budget": 80000000,
+  "budget": 100000000,
   "reputation": 78,
-  "style": "attacking",
-  "tendency": "possession",
-  "owner": "Tony Bloom",
-  "chairman": "Tony Bloom",
+  "style": "balanced",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
   "manager": "Roberto De Zerbi",
   "board_expectations": {
-    "league": "top_ten",
-    "cup": "quarter_final",
-    "champions_league": "none",
-    "patience": 80
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
     "league_titles": 0,
     "fa_cups": 0,
-    "league_cups": 0,
-    "champions_leagues": 0,
-    "europa_leagues": 0,
-    "community_shields": 0
+    "league_cups": 0
   },
-  "rivalry": ["crystal_palace"],
+  "rivalry": [],
   "facilities": {
-    "training_ground": 8,
-    "youth_academy": 8,
-    "stadium": 8,
-    "medical": 8
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
   },
   "tactics": {
     "preferred_formation": "4-2-3-1",
-    "attacking_style": "possession",
-    "defensive_line": "high",
-    "pressing": "high",
-    "tempo": "high"
+    "attacking_style": "balanced",
+    "defensive_line": "medium",
+    "pressing": "medium",
+    "tempo": "medium"
   }
 }

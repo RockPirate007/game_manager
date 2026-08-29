@@ -1,0 +1,31 @@
+{
+  "id": "coupe_de_france",
+  "name": "Кубок Франции (Куп де Франс)",
+  "name_en": "Coupe de France",
+  "type": "cup",
+  "country": "Франция",
+  "country_id": "france",
+  "flag": "🇫🇷",
+  "tier": 0,
+  "founded": 1917,
+  "organizer": "FFF",
+  "logo": "coupe_de_france.png",
+  "reputation": 85,
+  "description": "Главный кубковый турнир Франции. Открыт для всех уровней французского футбола.",
+  "format": {
+    "knockout_only": true,
+    "rounds": [
+      "Regional Rounds", "Seventh Round", "Eighth Round", "Round of 64",
+      "Round of 32", "Round of 16", "Quarter-finals", "Semi-finals", "Final"
+    ],
+    "ligue_1_entry": "Round of 64",
+    "single_match": true,
+    "extra_time": true,
+    "penalties": true
+  },
+  "current_champion": "Paris Saint-Germain",
+  "most_titles": {
+    "team": "Paris Saint-Germain",
+    "count": 14
+  }
+}

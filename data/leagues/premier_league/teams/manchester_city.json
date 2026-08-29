@@ -2,47 +2,46 @@
   "id": "manchester_city",
   "name": "Манчестер Сити",
   "name_en": "Manchester City",
-  "short_name": "MCFC",
+  "short_name": "MAN",
   "city": "Манчестер",
   "stadium": "Этихад",
   "stadium_capacity": 53400,
   "founded": 1880,
-  "colors": {"primary": "#6CABDD", "secondary": "#1C2C5B"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "manchester_city.png",
   "league": "premier_league",
-  "budget": 250000000,
-  "reputation": 98,
-  "style": "attacking",
-  "tendency": "possession",
-  "owner": "City Football Group",
-  "chairman": "Khaldoon Al Mubarak",
+  "budget": 300000000,
+  "reputation": 96,
+  "style": "balanced",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
   "manager": "Pep Guardiola",
   "board_expectations": {
-    "league": "champion",
-    "cup": "win",
-    "champions_league": "semi_final",
-    "patience": 95
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
-    "league_titles": 10,
-    "fa_cups": 7,
-    "league_cups": 8,
-    "champions_leagues": 1,
-    "europa_leagues": 1,
-    "community_shields": 7
+    "league_titles": 0,
+    "fa_cups": 0,
+    "league_cups": 0
   },
-  "rivalry": ["manchester_united"],
+  "rivalry": [],
   "facilities": {
-    "training_ground": 10,
-    "youth_academy": 9,
-    "stadium": 9,
-    "medical": 9
+    "training_ground": 7,
+    "youth_academy": 7,
+    "stadium": 7,
+    "medical": 7
   },
   "tactics": {
     "preferred_formation": "4-3-3",
-    "attacking_style": "possession",
-    "defensive_line": "high",
-    "pressing": "high",
-    "tempo": "high"
+    "attacking_style": "balanced",
+    "defensive_line": "medium",
+    "pressing": "medium",
+    "tempo": "medium"
   }
 }

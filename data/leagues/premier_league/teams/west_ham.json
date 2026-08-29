@@ -1,46 +1,45 @@
 {
   "id": "west_ham",
   "name": "Вест Хэм",
-  "name_en": "West Ham United",
-  "short_name": "WHUFC",
+  "name_en": "West Ham",
+  "short_name": "WES",
   "city": "Лондон",
-  "stadium": "Лондон Стадиум",
+  "stadium": "Олимпийский стадион",
   "stadium_capacity": 62500,
   "founded": 1895,
-  "colors": {"primary": "#7A263A", "secondary": "#1BB1E7"},
+  "colors": {
+    "primary": "#FF0000",
+    "secondary": "#FFFFFF"
+  },
   "logo": "west_ham.png",
   "league": "premier_league",
   "budget": 100000000,
-  "reputation": 80,
+  "reputation": 78,
   "style": "balanced",
-  "tendency": "direct",
-  "owner": "David Sullivan & David Gold",
-  "chairman": "David Sullivan",
-  "manager": "Julen Lopetegui",
+  "tendency": "balanced",
+  "owner": "Owner",
+  "chairman": "Chairman",
+  "manager": "David Moyes",
   "board_expectations": {
-    "league": "top_ten",
-    "cup": "semi_final",
-    "champions_league": "none",
-    "patience": 75
+    "league": "mid_table",
+    "cup": "fourth_round",
+    "patience": 70
   },
   "history": {
     "league_titles": 0,
-    "fa_cups": 3,
-    "league_cups": 0,
-    "champions_leagues": 0,
-    "europa_leagues": 0,
-    "community_shields": 1
+    "fa_cups": 0,
+    "league_cups": 0
   },
-  "rivalry": ["tottenham", "chelsea"],
+  "rivalry": [],
   "facilities": {
     "training_ground": 7,
     "youth_academy": 7,
-    "stadium": 8,
+    "stadium": 7,
     "medical": 7
   },
   "tactics": {
     "preferred_formation": "4-2-3-1",
-    "attacking_style": "direct",
+    "attacking_style": "balanced",
     "defensive_line": "medium",
     "pressing": "medium",
     "tempo": "medium"
