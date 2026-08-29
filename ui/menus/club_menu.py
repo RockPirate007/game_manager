@@ -22,10 +22,21 @@ class ClubMenu:
 
         Args:
             console: Объект консоли
-            club_data: Данные клуба
+            club_data: Данные клуба (словарь или объект Team)
         """
         self.console = console
-        self.club_data = club_data or self._default_club_data()
+        # Поддержка как словаря, так и объекта Team
+        if club_data and isinstance(club_data, dict):
+            self.club_data = club_data
+            self.team = club_data.get("team")
+        elif club_data:
+            # Если передан напрямую объект team
+            self.team = club_data
+            self.club_data = self._team_to_dict(club_data)
+        else:
+            self.team = None
+            self.club_data = self._default_club_data()
+        
         self.options = [
             ("squad", "👥 Состав"),
             ("tactics", "📋 Тактика"),
@@ -39,6 +50,41 @@ class ClubMenu:
             ("settings", "⚙️ Настройки"),
             ("back", "◀️ Назад"),
         ]
+    
+    def _team_to_dict(self, team) -> Dict[str, Any]:
+        """Преобразовать объект Team в словарь для совместимости."""
+        # Вычисляем средний рейтинг и зарплату
+        players = team.players if hasattr(team, 'players') else []
+        avg_rating = 0
+        wage_bill = 0
+        if players:
+            ratings = [p.rating if hasattr(p, 'rating') else 70 for p in players]
+            wages = [p.wage if hasattr(p, 'wage') else 50000 for p in players]
+            avg_rating = int(sum(ratings) / len(ratings)) if ratings else 72
+            wage_bill = sum(wages)
+        
+        return {
+            "name": team.name if hasattr(team, 'name') else "Мой клуб",
+            "league": team.league if hasattr(team, 'league') else "Неизвестна",
+            "position": 1,
+            "points": 0,
+            "balance": team.budget if hasattr(team, 'budget') else 50_000_000,
+            "transfer_budget": team.budget if hasattr(team, 'budget') else 20_000_000,
+            "wage_bill": wage_bill,
+            "stadium": team.stadium if hasattr(team, 'stadium') else "Стадион",
+            "capacity": 50000,
+            "fans": 25000,
+            "form": "WWWWW",
+            "next_match": {
+                "home_team": team.name if hasattr(team, 'name') else "Мой клуб",
+                "away_team": "Соперник",
+                "matchday": 1,
+                "date": "15 июня 2026",
+            },
+            "squad_count": len(players),
+            "avg_rating": avg_rating,
+            "morale": 75,
+        }
 
     def _default_club_data(self) -> Dict[str, Any]:
         """Данные клуба по умолчанию."""
@@ -145,9 +191,32 @@ class ClubMenu:
                     idx = int(choice) - 1
                     if 0 <= idx < len(self.options):
                         key, _ = self.options[idx]
+                        
+                        # Обработка выбора опции
                         if key == "back":
                             return "back"
-                        return key
+                        elif key == "squad":
+                            self.show_squad()
+                        elif key == "tactics":
+                            self.show_tactics()
+                        elif key == "transfers":
+                            self.show_transfers()
+                        elif key == "finances":
+                            self.show_finances()
+                        elif key == "training":
+                            self.show_training()
+                        elif key == "youth":
+                            self.show_youth()
+                        elif key == "calendar":
+                            self.show_calendar()
+                        elif key == "news":
+                            self.show_news()
+                        elif key == "save":
+                            self.show_save()
+                        elif key == "settings":
+                            self.show_settings()
+                        else:
+                            return key
                     else:
                         self.console.print_warning("Неверный номер опции.")
                         self.console.wait_for_key()
@@ -163,11 +232,24 @@ class ClubMenu:
         self.console.clear()
         self.console.print_header("👥 Состав команды")
 
-        if players:
+        # Если есть объект team с игроками, используем его
+        if self.team and hasattr(self.team, 'players') and self.team.players:
+            players_data = []
+            for p in self.team.players:
+                players_data.append({
+                    "name": p.name if hasattr(p, 'name') else "Неизвестно",
+                    "position": p.position.value if hasattr(p, 'position') and hasattr(p.position, 'value') else str(p.position) if hasattr(p, 'position') else "UTL",
+                    "age": p.age if hasattr(p, 'age') else 25,
+                    "rating": p.rating if hasattr(p, 'rating') else 70,
+                    "value": p.market_value if hasattr(p, 'market_value') else 1_000_000,
+                })
+            table = create_player_table(players_data, title=f"{self.team.name if hasattr(self.team, 'name') else 'Клуб'} - Основной состав ({len(players_data)} игроков)")
+            self.console.print(table)
+        elif players:
             table = create_player_table(players, title="Основной состав")
             self.console.print(table)
         else:
-            # Демо данные
+            # Демо данные если нет игроков
             demo_players = [
                 {"name": "Иванов Алексей", "position": "GK", "age": 28, "rating": 78, "value": 5_000_000},
                 {"name": "Петров Дмитрий", "position": "CB", "age": 25, "rating": 82, "value": 15_000_000},
@@ -184,6 +266,13 @@ class ClubMenu:
             table = create_player_table(demo_players, title="Основной состав")
             self.console.print(table)
 
+        self.console.wait_for_key()
+
+    def show_save(self) -> None:
+        """Сохранить игру."""
+        self.console.clear()
+        self.console.print_header("💾 Сохранение игры")
+        self.console.print_warning("Функция сохранения будет доступна в следующей версии.")
         self.console.wait_for_key()
 
     def show_tactics(self) -> None:

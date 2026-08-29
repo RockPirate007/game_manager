@@ -92,7 +92,7 @@ def new_game_flow(console: ConsoleUI):
                     console.print(f"Игроков: {selected_team.squad_size}")
                     console.wait_for_key()
 
-                    club_menu = ClubMenu(console, {"club_name": selected_team.name, "team": selected_team})
+                    club_menu = ClubMenu(console, selected_team)
                     club_menu.run()
                 else:
                     console.print_error("Неверный номер")
